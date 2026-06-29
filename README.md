@@ -30,7 +30,7 @@ The source workbook contains three related datasets:
 | Table | Purpose | Approx. coverage |
 |---|---|---|
 | `Orders` | Transaction-level sales records | 1,000 order lines / 957 unique orders |
-| `Customers` | Customer profile and loyalty information | 913 purchasing customers |
+| `Customers` | Customer profile and loyalty information | 913 purchasing customers (Distinct) |
 | `Products` | Coffee product, price, cost/profit, size and roast information | 48 products |
 
 **Time period:** January 2019 to August 2022. The final month is treated as incomplete in trend and forecast analysis.
